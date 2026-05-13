@@ -1,5 +1,6 @@
 from .ringX1_attn import ringX1_attn_func 
-from .ringX1o_attn import ringX1o_attn_func 
+from .ringX1o_attn import ringX1o_attn_func
+from .ringX1o_varlen_attn import ringX1o_varlen_attn_func
 from .ringX2_attn import ringX2_attn_func 
 from .ringX2o_attn import ringX2o_attn_func 
 from .ringX3_attn import ringX3_attn_func 
