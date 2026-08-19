@@ -52,12 +52,15 @@ except BaseException:
 # Hardware detection helpers  — must be kept for correct XPU fallthrough
 # ---------------------------------------------------------------------------
 
+_BACKEND = triton.runtime.driver.active.get_current_target().backend
+
+
 def is_hip():
-    return triton.runtime.driver.active.get_current_target().backend == "hip"
+    return _BACKEND == "hip"
 
 
 def is_cuda():
-    return triton.runtime.driver.active.get_current_target().backend == "cuda"
+    return _BACKEND == "cuda"
 
 
 def supports_host_descriptor():
